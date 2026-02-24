@@ -4,6 +4,10 @@ Author: Lakshmi S
 Domain: Cybersecurity | Web Application
 Tech Stack: React (TypeScript), Vite, Tailwind CSS, shadcn/ui, Node.js
 
+🌐 Live Demo
+
+🔗 https://cyaware.vercel.app/
+
 📖 Overview
 cyAware is a web-based cybersecurity awareness platform designed to educate users about common cyber threats and safe online practices.
 The application focuses on improving digital safety awareness by presenting cybersecurity concepts in a simple, interactive, and user-friendly way, making it suitable for students and general users.
