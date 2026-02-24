@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CyAware Cybersecurity Platform Design System 
+Inspired by cybersecurity aesthetics with purple/magenta theme
+*/
+
+@layer base {
+  :root {
+    /* Dark Neon theme color palette */
+    --background: 220 30% 3%;
+    --foreground: 180 100% 90%;
+
+    --cyber-dark: 220 30% 5%;
+    --cyber-blue: 195 100% 60%;
+    --cyber-cyan: 180 100% 70%;
+    --cyber-neon: 120 100% 80%;
+    --cyber-glow: 60 100% 70%;
+
+    --card: 220 30% 7%;
+    --card-foreground: 180 100% 95%;
+
+    --popover: 220 30% 10%;
+    --popover-foreground: 180 100% 95%;
+
+    --primary: 180 100% 70%;
+    --primary-foreground: 220 30% 5%;
+
+    --secondary: 220 30% 15%;
+    --secondary-foreground: 180 100% 90%;
+
+    --muted: 220 20% 12%;
+    --muted-foreground: 180 30% 70%;
+
+    --accent: 120 100% 70%;
+    --accent-foreground: 220 30% 5%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 180 50% 25%;
+    --input: 220 30% 12%;
+    --ring: 180 100% 70%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-cyber: linear-gradient(135deg, hsl(180 100% 60%), hsl(120 100% 70%));
+    --gradient-cyber-dark: linear-gradient(135deg, hsl(220 30% 3%), hsl(180 100% 8%));
+    --gradient-hero: linear-gradient(135deg, hsl(220 30% 3%) 0%, hsl(180 100% 8%) 50%, hsl(120 100% 12%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(220 30% 7% / 0.9), hsl(180 100% 8% / 0.8));
+
+    /* Shadows */
+    --shadow-cyber: 0 10px 30px hsl(180 100% 70% / 0.4);
+    --shadow-glow: 0 0 40px hsl(120 100% 70% / 0.6);
+    --shadow-card: 0 4px 20px hsl(220 30% 3% / 0.8);
+
+    /* Animation */
+    --transition-cyber: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 220 30% 2%;
+    --foreground: 180 100% 95%;
+
+    --card: 220 30% 5%;
+    --card-foreground: 180 100% 95%;
+
+    --popover: 220 30% 8%;
+    --popover-foreground: 180 100% 95%;
+
+    --primary: 180 100% 70%;
+    --primary-foreground: 220 30% 2%;
+
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 180 100% 95%;
+
+    --muted: 220 15% 12%;
+    --muted-foreground: 180 20% 65%;
+
+    --accent: 120 100% 70%;
+    --accent-foreground: 220 30% 2%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 180 40% 25%;
+    --input: 220 20% 18%;
+    --ring: 180 100% 70%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    background-image: 
+      radial-gradient(circle at 20% 80%, hsl(180 100% 60% / 0.15) 0%, transparent 60%),
+      radial-gradient(circle at 80% 20%, hsl(120 100% 70% / 0.1) 0%, transparent 60%),
+      radial-gradient(circle at 50% 50%, hsl(60 100% 70% / 0.05) 0%, transparent 70%);
+  }
+
+  .cyber-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .cyber-border {
+    border: 1px solid hsl(var(--primary) / 0.3);
+    background: linear-gradient(145deg, 
+      hsl(var(--card) / 0.8), 
+      hsl(var(--primary) / 0.05));
+  }
+}
